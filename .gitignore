@@ -1,0 +1,6 @@
+# .gitignore
+config.local.php
+uploads/tmp/
+*.zip
+.DS_Store
+Thumbs.db
